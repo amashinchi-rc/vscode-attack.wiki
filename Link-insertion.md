@@ -6,7 +6,7 @@ To insert a link, right-click an ATT&CK ID or name and select
 **ATT&CK: Insert link to ATT&CK website**.
 
 You can also insert a link by highlighting an ATT&CK ID or name, opening the
-Command Palette, and typing "ATT&CK: Insert link to ATT&CK website.
+Command Palette, and typing "ATT&CK: Insert link to ATT&CK website".
 
 👉 **Note:** Multi-word names must be fully highlighted in order to insert a
 link.
